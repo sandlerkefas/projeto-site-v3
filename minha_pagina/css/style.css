@@ -1,0 +1,363 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Oswald:wght@200..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Oswald:wght@200..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+body{
+    
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+}
+
+:root{
+    --branco: #fff;
+    --laranja: #FF6F00;
+    --azul-escuro: #000091;
+    --azul-normal: #002BFF;
+    --creme: #FFFAC7;
+    --cinza: #7C7C7C;
+    --transparente: rgba(0, 0, 0, 0.338);
+    --gradiente: linear-gradient(#000, var(--transparente));
+    --gradiente-navbar: linear-gradient(#0033ff, var(--transparente));
+}
+
+.barra-menu{
+    background-image: url("../img/paisagem-suica.jpg");
+}
+
+.container{
+    max-width: 1440px;
+    padding: 0 5%;
+    margin: 0 auto;
+}
+
+/*classes do site*/
+nav{
+    position: absolute;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    z-index: 10;
+}
+.menu-icone{
+    justify-content: end;
+}
+.logo a{
+    font-family: "Oswald", serif;
+    font-size: 30px;
+    font-weight: bold;
+    font-style: italic;
+    color: white;
+}
+.logo i{
+    font-family: "Lora", serif;
+    font-size: 30px;
+    font-weight: bold;
+    font-style: italic;
+    color: #006702;
+}
+.ul{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.ul li{
+    margin: 0 35px;
+    font-size: 15px;
+
+}
+.ul li a{
+    font-size: 14px;
+    justify-content: end;
+    color: #fff;
+    font-family: "Oswald", serif;
+    margin-left: 35px;
+    align-items: center;
+    transition: 0.3s;
+}
+.ul li a:hover{
+    font-weight: bold;
+    font-size: 18px;
+    color: #ffcc00;
+    text-shadow: 0px 4px 20px rgba(0,0,0,0.4);
+}
+
+/*classes da main*/
+main{
+    width: 100%;
+    height: 100vh;
+    background-image:
+     linear-gradient(
+        rgba(20, 100, 160, 0.45),
+        rgba(20, 100, 160, 0.45)
+     ),
+     url("../img/paisagem-suica.jpg");
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.text h1{
+    text-shadow: 0px 4px 20px rgba(0,0,0,0.4);
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    color: #fff;
+    font-size: 80px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    line-height: 0.9;
+}
+.text h5{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    color: #fff;
+    font-size: 30px;
+}
+
+/*classes da sessão do meio*/
+.meio{
+    padding: 80px 40px;
+    display: flex;
+    background: rgb(248, 245, 240);
+    justify-content: center;
+    align-items: center;
+}
+.meio a{
+    margin-top: 50px;
+    margin-bottom: 50px;
+    display: flex;
+    font-family: "Lora";
+
+    color: #FF6F00;
+
+    justify-content: center;
+    align-items: center;
+}
+
+/*Icone do mobile*/
+.menu-icone{
+    display: none;
+    position: relative;
+    z-index: 10;
+}
+
+/*Section do meio com imagenssss*/
+.meio .container{
+    display: flex;
+    justify-content: space-between;
+    margin: 30px auto;
+    gap: 60px;
+}
+.meio{
+    background-color: #fdfbe3;
+}
+.meio .card{
+    width: 550px;
+    height: 420px;
+    background-size: cover;
+    display: flex;
+    
+    border-radius: 20px;
+    overflow: hidden;
+    background-color: #ffffff;
+    transition: 0.3s;
+
+    
+}
+.card .img{
+    width: 350px;
+    height: 420px;
+    object-fit: cover;
+    transition: 0.3s;
+    position: relative;
+    overflow: hidden;
+    
+}
+
+.card:hover{
+    width: 650px;
+    height: 450px;
+    box-shadow: 0px 10px 67px 8px #000;
+    background-color: #d3faff;
+}
+.card .conteudo-do-card{
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+button{
+    background: #FF6F00;
+    border: none;
+    color: #fff;
+    padding: 12px 35px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.meio .roteiros h1{
+    padding: 80px;
+    margin: 13px 0;
+}
+
+/*responsividade*/
+@media (max-width: 960px){
+    .menu-icone{
+        justify-content: end;
+        align-items: center;
+        display: block;
+    }
+
+    .ul{
+        position: fixed;
+        background-image:
+     linear-gradient(
+        rgba(20, 100, 160, 0.45),
+        rgba(20, 100, 160, 0.45)
+     ),
+     url("../img/OIP.webp");
+     background-size: cover;
+
+     top: 0;
+     width: 100%;
+     height: 100%;
+     left: 100%;
+     transition: 0.3s;
+     flex-direction: column;
+     justify-content: center;
+    }
+    .ul li{
+        font-size: 20px;
+        margin: 20px 0;
+    }
+    .ul.ativo{
+        left: 0;
+    }
+    .meio .container{
+        flex-direction: column;
+    }
+    .meio .card{
+        width: 100%;
+    }
+    
+}
+
+.depoimento{
+    background: #7b00ff;
+    padding: 70px 0;
+}
+.depoimento-conteudo{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    background: #7b00ff;
+    
+    padding: 40px;
+}
+.depoimento-texto h2{
+    font-family: "Oswald", serif;
+    font-size: 38px;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+.depoimento-texto p{
+    font-family: "Lora", serif;
+    font-size: 20px;
+    line-height: 1.8;
+    color: #ffffff;
+    max-width: 720px;
+}
+.depoimento-autor p{
+    font-family: "Oswald", serif;
+    font-size: 22px;
+    color: #ffffff;
+    margin-bottom: 8px;
+}
+.depoimento-autor span{
+    font-family: "Lora", serif;
+    font-size: 16px;
+    color: #ffffff;
+}
+.depoimento-texto img{
+    width: 300px;
+    margin-top: 20px;
+    border-radius: 50%;
+    box-shadow: 0px 4px 20px rgba(0,0,0,0.4);
+    transition: 0.3s;
+}
+.depoimento-texto img:hover{
+     width: 400px;
+    box-shadow: 0px 4px 20px rgba(255, 0, 0, 0.4);
+}
+@media (max-width: 760px){
+    .depoimento-conteudo{
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+/* Style do footwr */
+.rodape{
+    background: #00144a;
+    color: #fff;
+    padding: 40px 0 20px;
+}
+.rodape-conteudo{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.rodape-info h3{
+    font-family: "Oswald", serif;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+.rodape-info p{
+    max-width: 520px;
+    color: #d1d7ff;
+    line-height: 1.6;
+}
+.rodape-links{
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+.rodape-links a{
+    color: #fff;
+    font-family: "Oswald", serif;
+    transition: color 0.3s ease;
+}
+.rodape-links a:hover{
+    color: #ffcc00;
+}
+.rodape-copy{
+    margin-top: 24px;
+    text-align: center;
+    color: #b8c0eb;
+    font-size: 14px;
+}
+
+
+@media (max-width: 760px){
+    .rodape-conteudo{
+        flex-direction: column;
+        text-align: center;
+    }
+    .rodape-links{
+        justify-content: center;
+    }
+}
